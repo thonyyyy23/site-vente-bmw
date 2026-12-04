@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contactez Apex Bavaria : formulaire, coordonnées et horaires.">
+  <title>Contact – Apex Bavaria</title>
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="entete">
+    <div class="entete-interieur">
+      <a class="logo" href="../index.html">Apex <span>Bavaria</span></a>
+      <nav aria-label="Navigation principale">
+        <ul class="menu">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="carte.html">Modèles et prix</a></li>
+          <li><a href="m4.html">Focus M4</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="bande-m"></div>
+  </header>
+
+  <main>
+    <section class="intro-page">
+      <div class="conteneur">
+        <h1>Contact</h1>
+        <p>Une question, un devis, un essai ? Écrivez-nous et nous répondons sous 24 heures ouvrées.</p>
+      </div>
+    </section>
+
+    <section class="bloc">
+      <div class="conteneur contact-grille">
+
+        <form action="contact.html" method="get">
+          <h2>Demande d’information</h2>
+
+          <div class="champ">
+            <label for="nom">Nom et prénom</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required>
+          </div>
+
+          <div class="champ">
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="champ">
+            <label for="tel">Téléphone</label>
+            <input type="tel" id="tel" name="tel" autocomplete="tel">
+          </div>
+
+          <div class="champ">
+            <label for="modele">Modèle qui vous intéresse</label>
+            <select id="modele" name="modele">
+              <option value="m4-competition">BMW M4 Competition</option>
+              <option value="m4-cabriolet">BMW M4 Cabriolet</option>
+              <option value="m4-cs">BMW M4 CS</option>
+              <option value="m4-csl">BMW M4 CSL</option>
+              <option value="m3">BMW M3 Competition</option>
+              <option value="m2">BMW M2</option>
+              <option value="m5">BMW M5</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+
+          <fieldset class="choix">
+            <legend>Votre demande</legend>
+            <label><input type="radio" name="demande" value="essai" checked> Essai</label>
+            <label><input type="radio" name="demande" value="devis"> Devis</label>
+            <label><input type="radio" name="demande" value="reprise"> Reprise</label>
+          </fieldset>
+
+          <div class="champ">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <button class="btn" type="submit">Envoyer ma demande</button>
+          <p class="note">Ce formulaire est une démonstration : aucun message n’est réellement envoyé.</p>
+        </form>
+
+        <div>
+          <article class="carte">
+            <h2>Coordonnées</h2>
+            <ul>
+              <li>Apex Bavaria</li>
+              <li>12 avenue de la Vitesse, 75017 Paris (adresse fictive)</li>
+              <li>Téléphone : 01 23 45 67 89</li>
+              <li>E-mail : contact@apex-bavaria.example</li>
+            </ul>
+          </article>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Horaires d’ouverture</caption>
+              <tbody>
+                <tr><th scope="row">Lundi au vendredi</th><td>9 h – 19 h</td></tr>
+                <tr><th scope="row">Samedi</th><td>10 h – 18 h</td></tr>
+                <tr><th scope="row">Dimanche</th><td>Fermé</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <h2>Apex Bavaria</h2>
+          <p>Spécialiste de la vente et de la reprise de BMW M, avec une passion assumée pour la M4. Concession imaginaire créée pour un projet étudiant.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="carte.html">Modèles et prix</a></li>
+            <li><a href="m4.html">Focus M4</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Nous joindre</h2>
+          <ul>
+            <li>01 23 45 67 89</li>
+            <li>contact@apex-bavaria.example</li>
+            <li><a href="contact.html">Demander un essai</a></li>
+          </ul>
+        </div>
+      </div>
+      <small>© 2026 Apex Bavaria – Site fictif réalisé dans le cadre du cours HTML &amp; CSS (L1 Informatique). Non affilié à BMW AG ; les marques citées appartiennent à leurs propriétaires. Prix et disponibilités fictifs.</small>
+    </div>
+  </footer>
+
+</body>
+</html>
