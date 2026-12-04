@@ -41,3 +41,7 @@ site-vitrine-nom-prenom/
 ## Remarques
 
 Les prix, adresses et coordonnées sont **fictifs**. Les images sont des illustrations SVG dessinées pour le projet. Site sans lien avec BMW AG.
+
+## Déploiement
+
+Site statique déployé sur Vercel depuis le dépôt GitHub (aucune configuration).
