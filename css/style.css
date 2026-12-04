@@ -132,3 +132,130 @@ section.bloc.sombre a { color: var(--m-bleu-clair); }
 .hero p { color: #c3c9d0; font-size: 1.15rem; }
 .hero img { width: 100%; }
 
+/* ---------- Boutons ---------- */
+.boutons { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+
+.btn {
+  display: inline-block;
+  padding: .8rem 1.5rem;
+  font-weight: 700;
+  font-family: inherit;
+  font-size: 1rem;
+  background: var(--m-rouge);
+  color: #fff;
+  border: 2px solid var(--m-rouge);
+  border-radius: var(--rayon);
+  cursor: pointer;
+  transition: background .25s, color .25s, border-color .25s, transform .25s;
+}
+.btn:hover, .btn:focus-visible { background: #fff; color: var(--m-rouge); border-color: #fff; transform: translateY(-2px); }
+
+.btn.secondaire { background: transparent; color: #fff; border-color: #fff; }
+.btn.secondaire:hover { background: #fff; color: var(--carbone); }
+
+/* ---------- Chiffres clés ---------- */
+.chiffres {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border-top: 1px solid #2a3037;
+  margin-top: 2rem;
+}
+.chiffres div { padding: 1.25rem 1rem; border-right: 1px solid #2a3037; }
+.chiffres div:last-child { border-right: none; }
+.chiffres strong { display: block; font-family: var(--police-titre); font-size: 2rem; color: #fff; line-height: 1.1; }
+.chiffres span { color: #aab2bb; font-size: .95rem; }
+
+/* ---------- Cartes ---------- */
+.grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.grille.deux { grid-template-columns: repeat(2, 1fr); }
+
+.carte {
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-top: 4px solid var(--carbone);
+  border-radius: var(--rayon);
+  padding: 1.4rem;
+  transition: border-top-color .25s, transform .25s, box-shadow .25s;
+}
+.carte:hover { border-top-color: var(--m-rouge); transform: translateY(-4px); box-shadow: 0 10px 24px rgba(16, 19, 22, .12); }
+.carte p { color: var(--discret); max-width: none; }
+.carte ul { padding-left: 1.1rem; margin: 0; color: var(--discret); }
+
+/* ---------- Tableaux ---------- */
+.table-wrap { overflow-x: auto; border: 1px solid var(--bordure); border-radius: var(--rayon); background: var(--surface); }
+
+table { width: 100%; border-collapse: collapse; }
+table.large { min-width: 640px; }
+caption { text-align: left; padding: .9rem 1rem; font-weight: 700; color: var(--discret); }
+
+th, td { padding: .75rem 1rem; text-align: left; border-bottom: 1px solid var(--bordure); }
+thead th { background: var(--carbone); color: #fff; font-weight: 600; }
+tbody tr { transition: background .2s; }
+tbody tr:hover { background: #eaf3fc; }
+tr.vedette { background: #fdecee; }
+tr.vedette th { color: var(--m-rouge); }
+td.prix { font-weight: 700; white-space: nowrap; }
+
+/* ---------- Frise chronologique (histoire de la M4) ---------- */
+.frise { list-style: none; margin: 0; padding: 0; border-left: 4px solid var(--carbone); }
+.frise li { position: relative; padding: 0 0 1.6rem 1.6rem; }
+.frise li::before {
+  content: "";
+  position: absolute;
+  left: -11px; top: .35rem;
+  width: 18px; height: 18px;
+  background: var(--m-rouge);
+  border: 3px solid var(--blanc);
+  border-radius: 50%;
+}
+.frise .annee { font-family: var(--police-titre); font-weight: 800; font-size: 1.5rem; display: block; }
+.frise p { color: var(--discret); margin-bottom: 0; }
+
+/* ---------- Galerie ---------- */
+.galerie { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+
+.galerie figure { margin: 0; background: var(--surface); border: 1px solid var(--bordure); border-radius: var(--rayon); overflow: hidden; }
+.galerie .cadre { overflow: hidden; }
+.galerie img { width: 100%; transition: transform .45s; }
+.galerie figure:hover img { transform: scale(1.06); }
+.galerie figcaption { padding: .75rem 1rem; font-size: .95rem; color: var(--discret); }
+.galerie figcaption strong { display: block; color: var(--texte); }
+
+/* ---------- Formulaire ---------- */
+.contact-grille > * { min-width: 0; }
+.contact-grille { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: start; }
+
+form { background: var(--surface); border: 1px solid var(--bordure); border-radius: var(--rayon); padding: 1.5rem; }
+fieldset { border: 1px solid var(--bordure); border-radius: var(--rayon); margin: 0 0 1.1rem; padding: .8rem 1rem; }
+legend { font-weight: 700; padding: 0 .4rem; }
+.champ { margin-bottom: 1.1rem; }
+label { display: block; font-weight: 600; margin-bottom: .3rem; }
+.choix label { display: inline-block; font-weight: 400; margin-right: 1.2rem; }
+
+input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+  width: 100%;
+  padding: .7rem .8rem;
+  font: inherit;
+  color: var(--texte);
+  background: var(--blanc);
+  border: 2px solid var(--bordure);
+  border-radius: var(--rayon);
+  transition: border-color .2s, background .2s;
+}
+input:hover, select:hover, textarea:hover { border-color: var(--m-bleu-clair); }
+input:focus, select:focus, textarea:focus { border-color: var(--m-bleu-fonce); background: #fff; outline: none; }
+textarea { min-height: 130px; resize: vertical; }
+
+.note { font-size: .9rem; color: var(--discret); }
+
+/* ---------- Pied de page ---------- */
+.pied { background: var(--carbone); color: #aab2bb; padding: 2.5rem 0 1.5rem; margin-top: 0; }
+.pied-grille { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1.5rem; }
+.pied h2 { font-size: 1.1rem; color: #fff; }
+.pied ul { list-style: none; padding: 0; margin: 0; }
+.pied li { margin-bottom: .3rem; }
+.pied a { color: var(--m-bleu-clair); }
+.pied a:hover { color: #fff; }
+.pied small { display: block; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #2a3037; }
+
