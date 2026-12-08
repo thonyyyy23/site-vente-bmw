@@ -1,8 +1,3 @@
-/* ==========================================================
-   Apex Bavaria – site vitrine BMW M4
-   Un seul fichier CSS pour tout le site
-   ========================================================== */
-
 :root {
   --blanc: #f4f5f6;
   --surface: #ffffff;
@@ -294,9 +289,42 @@ textarea { min-height: 130px; resize: vertical; }
 }
 
 /* ---------- Cartes et boutons sur fond sombre ---------- */
-.sombre .carte { background: var(--carbone-2); border-color: #2a3037; border-top-color: #fff; }
+.sombre .carte { background: var(--carbone-2); border-color: #2a3037; border-top-color: #000000; }
 .sombre .carte:hover { border-top-color: var(--m-rouge); box-shadow: 0 10px 24px rgba(0, 0, 0, .4); }
 .sombre .carte h3 { color: #fff; }
 .sombre .carte p, .sombre .carte li { color: #b4bcc5; }
 section.bloc.sombre a.btn { color: #fff; }
 section.bloc.sombre a.btn:hover, section.bloc.sombre a.btn:focus-visible { color: var(--m-rouge); }
+
+h2, h1, strong {
+  font-family:'Times New Roman', Times, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.galerie {
+  max-width: 852px;
+  margin: 0 auto;
+  padding: 4px 16px;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid: 13px
+}
+
+.grille img {
+  width: 100%;
+  aspect-ratio: 21/20;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
