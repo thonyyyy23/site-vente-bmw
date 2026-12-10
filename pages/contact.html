@@ -12,7 +12,7 @@
 
   <header class="entete">
     <div class="entete-interieur">
-      <a class="logo" href="../index.html"><span>Bavaria</span></a>
+      <a class="logo" href="../index.html"><span>Thony</span></a>
       <nav aria-label="Navigation principale">
         <ul class="menu">
           <li><a href="../index.html">Accueil</a></li>
@@ -26,8 +26,9 @@
   </header>
 
   <main>
-    <section class="intro-page">
+    <section class="hero">
       <div class="conteneur">
+        <br>
         <h1>Contact</h1>
         <p>Une question, un devis, un essai ? Écrivez-nous et nous répondons sous 24 heures ouvrées.</p>
       </div>
@@ -41,63 +42,41 @@
 
           <div class="champ">
             <label for="nom">Nom et prénom</label>
-            <input type="text" id="nom" name="nom" autocomplete="name" required>
+            <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Nom et Prénom" required>
           </div>
 
           <div class="champ">
             <label for="email">Adresse e-mail</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="thomas@gmail.com" required>
           </div>
 
           <div class="champ">
-            <label for="tel">Téléphone</label>
-            <input type="tel" id="tel" name="tel" autocomplete="tel">
+            <label for="sujet">Sujet</label>
+            <input type="text" id="sujet" name="sujet" autocomplete="sujet" placeholder="Votre sujet / Votre problème " required>
           </div>
-
-          <div class="champ">
-            <label for="modele">Modèle qui vous intéresse</label>
-            <select id="modele" name="modele">
-              <option value="m4-competition">BMW M4 Competition</option>
-              <option value="m4-cabriolet">BMW M4 Cabriolet</option>
-              <option value="m4-cs">BMW M4 CS</option>
-              <option value="m4-csl">BMW M4 CSL</option>
-              <option value="m3">BMW M3 Competition</option>
-              <option value="m2">BMW M2</option>
-              <option value="m5">BMW M5</option>
-              <option value="autre">Autre</option>
-            </select>
-          </div>
-
-          <fieldset class="choix">
-            <legend>Votre demande</legend>
-            <label><input type="radio" name="demande" value="essai" checked> Essai</label>
-            <label><input type="radio" name="demande" value="devis"> Devis</label>
-            <label><input type="radio" name="demande" value="reprise"> Reprise</label>
-          </fieldset>
 
           <div class="champ">
             <label for="message">Message</label>
-            <textarea id="message" name="message" required></textarea>
+            <textarea id="message" name="message" placeholder="Votre message" maxlength="300"></textarea>
           </div>
 
           <button class="btn" type="submit">Envoyer ma demande</button>
-          <p class="note">Ce formulaire est une démonstration : aucun message n’est réellement envoyé.</p>
         </form>
 
         <div>
-          <article class="carte">
+          <article class="bio">
             <h2>Coordonnées</h2>
             <ul>
-              <li>Apex Bavaria</li>
-              <li>12 avenue de la Vitesse, 75017 Paris (adresse fictive)</li>
+              <li>Thony</li>
+              <li>12 avenue de la Vitesse, 75017 Paris</li>
               <li>Téléphone : 01 23 45 67 89</li>
               <li>E-mail : contact@apex-bavaria.example</li>
             </ul>
           </article>
 
-          <div class="table-wrap">
+          <div class="bio">
             <table>
-              <caption>Horaires d’ouverture</caption>
+              <h2>Horaires d’ouverture</h2>
               <tbody>
                 <tr><th scope="row">Lundi au vendredi</th><td>9 h – 19 h</td></tr>
                 <tr><th scope="row">Samedi</th><td>10 h – 18 h</td></tr>
@@ -105,6 +84,8 @@
               </tbody>
             </table>
           </div>
+          <br>
+          <img src="../images/img2.webp" alt="BMW">
         </div>
 
       </div>
@@ -112,9 +93,10 @@
 
   </main>
 
-  <footer class="pied">
-      <small>© 2026 Thony</small>
-  </footer>
+<footer class="pied">
+  <span>© 2026 Maison Vanille</span>
+  <span>Site fictif réalisé pour un projet HTML &amp; CSS</span>
+</footer>
 
 </body>
 </html>
