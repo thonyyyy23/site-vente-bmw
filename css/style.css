@@ -431,3 +431,7 @@ body { margin: 0; font-family: Arial, sans-serif; }
       border: 1px solid #be5757;
       padding: 24px;
     }
+    .word{
+      font-family: sans-serif;
+      color: #000000;
+    }
